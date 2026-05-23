@@ -2,6 +2,40 @@
 
 This template should help get you started developing with Svelte and TypeScript in Vite.
 
+## Installation
+
+To get started with this project, follow these steps:
+
+1. **Clone the repository** (or create a new project using this template):
+   ```bash
+   npx degit your-username/your-repo-name my-svelte-app
+   cd my-svelte-app
+   ```
+
+2. **Install dependencies**:
+   ```bash
+   npm install
+   ```
+
+3. **Start the development server**:
+   ```bash
+   npm run dev
+   ```
+
+   This will start a local development server, typically at `http://localhost:5173`.
+
+4. **Build for production**:
+   ```bash
+   npm run build
+   ```
+
+   The output will be in the `dist` directory.
+
+5. **Preview the production build**:
+   ```bash
+   npm run preview
+   ```
+
 ## Recommended IDE Setup
 
 [VS Code](https://code.visualstudio.com/) + [Svelte](https://marketplace.visualstudio.com/items?itemName=svelte.svelte-vscode).
